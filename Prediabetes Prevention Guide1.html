@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Prediabetes Guide - Dr Hisham AlKhatib</title>
+  <style>
+    :root {
+      --primary: #1e88e5;
+      --secondary: #43a047;
+      --tertiary: #fb8c00;
+      --light: #f5f5f5;
+      --dark: #333;
+      --box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #fafafa;
+      color: var(--dark);
+      padding: 20px;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: var(--primary);
+      color: white;
+      border-radius: 10px;
+      box-shadow: var(--box-shadow);
+    }
+    h1 {
+      font-size: 1.8rem;
+    }
+    .author {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .lang-toggle, .search-box {
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    .lang-toggle {
+      background: var(--light);
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .search-box {
+      flex: 1;
+      min-width: 250px;
+    }
+    .section {
+      background: white;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      box-shadow: var(--box-shadow);
+    }
+    .section-header {
+      background: var(--primary);
+      color: white;
+      padding: 16px;
+      cursor: pointer;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .section-content {
+      display: none;
+      padding: 20px;
+    }
+    .section.open .section-content {
+      display: block;
+    }
+    .subsection {
+      background: var(--light);
+      border-left: 4px solid var(--secondary);
+      padding: 14px;
+      margin: 15px 0;
+      border-radius: 0 6px 6px 0;
+    }
+    .tertiary-box {
+      background: #e3f2fd;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border-left: 3px solid var(--tertiary);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background-color: var(--primary);
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    ul, ol {
+      margin-left: 20px;
+      margin-top: 8px;
+      margin-bottom: 12px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .hidden {
+      display: none;
+    }
+    @media (max-width: 600px) {
+      .controls {
+        flex-direction: column;
+      }
+      .search-box {
+        width: 100%;
+      }
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      td:before, th:before {
+        content: attr(data-label);
+        float: left;
+        font-weight: bold;
+        width: 40%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Prediabetes Prevention Guide</h1>
+  <div class="author">Dr Hisham AlKhatib</div>
+</header>
+
+<div class="controls">
+  <input type="text" id="searchInput" class="search-box" placeholder="Search (in English or Arabic)...">
+  <button id="langToggle" class="lang-toggle">العربية</button>
+</div>
+
+<!-- Section 1: What is Prediabetes? -->
+<div class="section open" data-en="What is Prediabetes?" data-ar="ما هو ما قبل السكري؟">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-title">What is Prediabetes?</span>
+    <span>▼</span>
+  </div>
+  <div class="section-content">
+    <div class="subsection" data-en="Prediabetes is a condition where blood glucose levels are higher than normal but not yet high enough to be diagnosed as diabetes." 
+         data-ar="ما قبل السكري هو حالة يكون فيها مستوى سكر الدم أعلى من الطبيعي، ولكن ليس مرتفعًا بما يكفي لتشخيصه كمرض سكري.">
+      <p><strong>English:</strong> Prediabetes is a condition where blood glucose levels are higher than normal but not yet high enough to be diagnosed as diabetes.</p>
+      <p dir="rtl"><strong>العربية:</strong> ما قبل السكري هو حالة يكون فيها مستوى سكر الدم أعلى من الطبيعي، ولكن ليس مرتفعًا بما يكفي لتشخيصه كمرض سكري.</p>
+    </div>
+
+    <div class="tertiary-box">
+      <table>
+        <thead>
+          <tr>
+            <th data-en="Test" data-ar="الاختبار">Test</th>
+            <th data-en="Normal" data-ar="طبيعي">Normal</th>
+            <th data-en="Prediabetes" data-ar="ما قبل السكري">Prediabetes</th>
+            <th data-en="Diabetes" data-ar="السكري">Diabetes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-en="Fasting Plasma Glucose (FPG)" data-ar="سكر الصيام">Fasting Plasma Glucose (FPG)</td>
+            <td data-en="&lt;100 mg/dL" data-ar="أقل من 100 مغ/دل">&lt;100 mg/dL</td>
+            <td data-en="100–125 mg/dL" data-ar="100–125 مغ/دل">100–125 mg/dL</td>
+            <td data-en="≥126 mg/dL" data-ar="≥126 مغ/دل">≥126 mg/dL</td>
+          </tr>
+          <tr>
+            <td data-en="HbA1c" data-ar="الهيموغلوبين السكري">HbA1c</td>
+            <td data-en="&lt;5.7%" data-ar="أقل من 5.7%">&lt;5.7%</td>
+            <td data-en="5.7–6.4%" data-ar="5.7–6.4%">5.7–6.4%</td>
+            <td data-en="≥6.5%" data-ar="≥6.5%">≥6.5%</td>
+          </tr>
+          <tr>
+            <td data-en="Oral Glucose Tolerance Test (2-hr PG)" data-ar="اختبار تحمل الجلوكوز">Oral Glucose Tolerance Test (2-hr PG)</td>
+            <td data-en="&lt;140 mg/dL" data-ar="أقل من 140 مغ/دل">&lt;140 mg/dL</td>
+            <td data-en="140–199 mg/dL" data-ar="140–199 مغ/دل">140–199 mg/dL</td>
+            <td data-en="≥200 mg/dL" data-ar="≥200 مغ/دل">≥200 mg/dL</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Section 2: Prevention Strategies -->
+<div class="section" data-en="How to Prevent Progression to Type 2 Diabetes" data-ar="كيفية الوقاية من تطور المرض إلى السكري من النوع الثاني">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-title">How to Prevent Progression to Type 2 Diabetes</span>
+    <span>▼</span>
+  </div>
+  <div class="section-content">
+    <div class="subsection" data-en="Key lifestyle changes:" data-ar="التغييرات الرئيسية في نمط الحياة:">
+      <ul>
+        <li data-en="Lose 5–7% of body weight" data-ar="فقدان 5–7% من وزن الجسم">Lose 5–7% of body weight</li>
+        <li data-en="150 minutes of moderate exercise per week" data-ar="150 دقيقة من التمارين المعتدلة أسبوعيًا">150 minutes of moderate exercise per week</li>
+        <li data-en="Eat a diet rich in fiber, whole grains, and lean protein" data-ar="تناول نظام غذائي غني بالألياف والحبوب الكاملة والبروتين قليل الدهن">Eat a diet rich in fiber, whole grains, and lean protein</li>
+        <li data-en="Minimize added sugars and processed foods" data-ar="تقليل السكريات المضافة والأطعمة المصنعة">Minimize added sugars and processed foods</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Section 3: What to Eat -->
+<div class="section" data-en="Dietary Guidelines" data-ar="إرشادات غذائية">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-title">Dietary Guidelines</span>
+    <span>▼</span>
+  </div>
+  <div class="section-content">
+    <div class="tertiary-box">
+      <p data-en="✅ Encouraged Foods:" data-ar="✅ الأطعمة الموصى بها:"><strong>✅ Encouraged Foods:</strong></p>
+      <ul>
+        <li data-en="Non-starchy vegetables (spinach, broccoli, kale, peppers)" data-ar="خضروات غير نشوية (سبانخ، بروكلي، كرنب، فلفل)">Non-starchy vegetables (spinach, broccoli, kale, peppers)</li>
+        <li data-en="Whole grains (oats, quinoa, barley, brown rice)" data-ar="حبوب كاملة (شوفان، كينوا، شعير، أرز بني)">Whole grains (oats, quinoa, barley, brown rice)</li>
+        <li data-en="Legumes (lentils, chickpeas, black beans)" data-ar="بقوليات (عدس، حمص، فاصولياء سوداء)">Legumes (lentils, chickpeas, black beans)</li>
+        <li data-en="Lean proteins (skinless poultry, fish, tofu, eggs)" data-ar="بروتينات قليلة الدهن (دواجن منزوعة الجلد، سمك، توفو، بيض)">Lean proteins (skinless poultry, fish, tofu, eggs)</li>
+        <li data-en="Healthy fats (avocado, almonds, walnuts, olive oil)" data-ar="دهون صحية (أفوكادو، لوز، جوز، زيت زيتون)">Healthy fats (avocado, almonds, walnuts, olive oil)</li>
+        <li data-en="Low-sugar fruits (berries, apples, pears, citrus)" data-ar="فواكه قليلة السكر (توت، تفاح، كمثرى، حمضيات)">Low-sugar fruits (berries, apples, pears, citrus)</li>
+      </ul>
+    </div>
+    <div class="tertiary-box">
+      <p data-en="❌ Avoid or Limit:" data-ar="❌ تجنب أو قلل من:"><strong>❌ Avoid or Limit:</strong></p>
+      <ul>
+        <li data-en="Sugary drinks (soda, juice, sweetened coffee)" data-ar="المشروبات السكرية (صودا، عصير، قهوة محلاة)">Sugary drinks (soda, juice, sweetened coffee)</li>
+        <li data-en="White bread, pastries, cookies" data-ar="خبز أبيض، معجنات، بسكويت">White bread, pastries, cookies</li>
+        <li data-en="Processed meats (sausages, bacon)" data-ar="اللحوم المصنعة (سجق، بيكون)">Processed meats (sausages, bacon)</li>
+        <li data-en="Fried foods and excessive alcohol" data-ar="الأطعمة المقلية والكحول المفرط">Fried foods and excessive alcohol</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- Section 4: 1-Month Meal Plan -->
+<div class="section" data-en="1-Month Meal Plan (Weekly Template)" data-ar="خطة وجبات شهرية (نموذج أسبوعي)">
+  <div class="section-header" onclick="toggleSection(this)">
+    <span class="section-title">1-Month Meal Plan (Weekly Template)</span>
+    <span>▼</span>
+  </div>
+  <div class="section-content">
+    <div class="tertiary-box">
+      <table>
+        <thead>
+          <tr>
+            <th data-en="Day" data-ar="اليوم" data-label="Day">Day</th>
+            <th data-en="Breakfast" data-ar="الإفطار" data-label="Breakfast">Breakfast</th>
+            <th data-en="Lunch" data-ar="الغداء" data-label="Lunch">Lunch</th>
+            <th data-en="Dinner" data-ar="العشاء" data-label="Dinner">Dinner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-en="Monday" data-ar="الاثنين" data-label="Day">Monday</td>
+            <td data-en="Oats with chia seeds, berries & almond milk" data-ar="شوفان مع بذور الشيا، توت وحليب لوز" data-label="Breakfast">Oats with chia seeds, berries & almond milk</td>
+            <td data-en="Grilled chicken salad with olive oil + ½ avocado" data-ar="سلطة دجاج مشوي بزيت الزيتون + نصف أفوكادو" data-label="Lunch">Grilled chicken salad with olive oil + ½ avocado</td>
+            <td data-en="Baked salmon + quinoa + steamed broccoli" data-ar="سمك سلمون مشوي + كينوا + بروكلي مطهو" data-label="Dinner">Baked salmon + quinoa + steamed broccoli</td>
+          </tr>
+          <tr>
+            <td data-en="Tuesday" data-ar="الثلاثاء" data-label="Day">Tuesday</td>
+            <td data-en="Greek yogurt (unsweetened) + walnuts + cinnamon" data-ar="زبادي يوناني غير محلى + جوز + قرفة" data-label="Breakfast">Greek yogurt (unsweetened) + walnuts + cinnamon</td>
+            <td data-en="Lentil soup + 1 slice whole-grain toast" data-ar="شوربة عدس + شريحة خبز كامل الحبوب" data-label="Lunch">Lentil soup + 1 slice whole-grain toast</td>
+            <td data-en="Turkey & veggie stir-fry with ½ cup brown rice" data-ar="تركى وخضروات سوتيه مع نصف كوب أرز بني" data-label="Dinner">Turkey & veggie stir-fry with ½ cup brown rice</td>
+          </tr>
+          <tr>
+            <td data-en="Wednesday" data-ar="الأربعاء" data-label="Day">Wednesday</td>
+            <td data-en="Veggie omelet (spinach, tomato) + 1 toast" data-ar="عجة خضروات (سبانخ، طماطم) + شريحة خبز" data-label="Breakfast">Veggie omelet (spinach, tomato) + 1 toast</td>
+            <td data-en="Leftover turkey stir-fry" data-ar="بقايا تركى سوتيه" data-label="Lunch">Leftover turkey stir-fry</td>
+            <td data-en="Grilled chicken + small roasted sweet potato + green beans" data-ar="دجاج مشوي + بطاطا حلوة صغيرة مشوية + فاصولياء خضراء" data-label="Dinner">Grilled chicken + small roasted sweet potato + green beans</td>
+          </tr>
+          <tr>
+            <td data-en="Thursday" data-ar="الخميس" data-label="Day">Thursday</td>
+            <td data-en="Smoothie: spinach, ½ banana, protein powder, unsweetened almond milk" data-ar="سموذي: سبانخ، نصف موزة، بروتين، حليب لوز غير محلى" data-label="Breakfast">Smoothie: spinach, ½ banana, protein powder, unsweetened almond milk</td>
+            <td data-en="Tuna salad (in olive oil) in lettuce wraps + side salad" data-ar="سلطة تونة (بزيت الزيتون) في أوراق خس + سلطة جانبية" data-label="Lunch">Tuna salad (in olive oil) in lettuce wraps + side salad</td>
+            <td data-en="Baked cod + barley + sautéed zucchini" data-ar="سمك قد مشوي + شعير + كوسا مقلية قليلاً" data-label="Dinner">Baked cod + barley + sautéed zucchini</td>
+          </tr>
+          <tr>
+            <td data-en="Friday" data-ar="الجمعة" data-label="Day">Friday</td>
+            <td data-en="Chia pudding with unsweetened almond milk + strawberries" data-ar="بودينغ الشيا مع حليب لوز غير محلى + فراولة" data-label="Breakfast">Chia pudding with unsweetened almond milk + strawberries</td>
+            <td data-en="Quinoa bowl: black beans, corn, avocado, lime" data-ar="وعاء كينوا: فاصولياء سوداء، ذرة، أفوكادو، ليمون" data-label="Lunch">Quinoa bowl: black beans, corn, avocado, lime</td>
+            <td data-en="Grilled tofu or chicken + cauliflower rice + broccoli" data-ar="توفو أو دجاج مشوي + أرز قرنبيط + بروكلي" data-label="Dinner">Grilled tofu or chicken + cauliflower rice + broccoli</td>
+          </tr>
+          <tr>
+            <td data-en="Saturday" data-ar="السبت" data-label="Day">Saturday</td>
+            <td data-en="Scrambled eggs + sautéed mushrooms + ½ avocado" data-ar="بيض مخفوق + فطر مقلي قليلاً + نصف أفوكادو" data-label="Breakfast">Scrambled eggs + sautéed mushrooms + ½ avocado</td>
+            <td data-en="Leftover quinoa bowl" data-ar="بقايا وعاء الكينوا" data-label="Lunch">Leftover quinoa bowl</td>
+            <td data-en="Grilled shrimp + farro + asparagus" data-ar="جمبري مشوي + فارو + هليون" data-label="Dinner">Grilled shrimp + farro + asparagus</td>
+          </tr>
+          <tr>
+            <td data-en="Sunday" data-ar="الأحد" data-label="Day">Sunday</td>
+            <td data-en="Whole-grain English muffin + avocado + poached egg" data-ar="مافن إنجليزي كامل الحبوب + أفوكادو + بيض مسلوق" data-label="Breakfast">Whole-grain English muffin + avocado + poached egg</td>
+            <td data-en="Mediterranean salad (cucumber, tomato, olives, feta) + grilled chicken" data-ar="سلطة متوسطية (خيار، طماطم، زيتون، جبنة فيتا) + دجاج مشوي" data-label="Lunch">Mediterranean salad (cucumber, tomato, olives, feta) + grilled chicken</td>
+            <td data-en="Baked chicken thighs + roasted Brussels sprouts + ½ cup brown rice" data-ar="أفخاذ دجاج مشوية + كرنب بروكسل مشوي + نصف كوب أرز بني" data-label="Dinner">Baked chicken thighs + roasted Brussels sprouts + ½ cup brown rice</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="margin-top: 15px; font-style: italic;" data-en="🔁 Repeat this weekly template for 4 weeks, rotating proteins and vegetables to maintain variety." 
+         data-ar="🔁 كرر هذا النموذج الأسبوعي لمدة 4 أسابيع، مع تدوير مصادر البروتين والخضروات للحفاظ على التنوع.">
+        🔁 Repeat this weekly template for 4 weeks, rotating proteins and vegetables to maintain variety.
+      </p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Language state
+  let currentLang = 'en'; // 'en' or 'ar'
+
+  // DOM elements
+  const langToggle = document.getElementById('langToggle');
+  const searchInput = document.getElementById('searchInput');
+  const allSections = document.querySelectorAll('.section');
+  const allTextElements = document.querySelectorAll('[data-en]');
+
+  // Toggle section open/close
+  function toggleSection(header) {
+    const section = header.closest('.section');
+    section.classList.toggle('open');
+    const arrow = header.querySelector('span:last-child');
+    arrow.textContent = section.classList.contains('open') ? '▲' : '▼';
+  }
+
+  // Switch language
+  langToggle.addEventListener('click', () => {
+    currentLang = currentLang === 'en' ? 'ar' : 'en';
+    langToggle.textContent = currentLang === 'en' ? 'العربية' : 'English';
+    document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+    // Update all translatable elements
+    allTextElements.forEach(el => {
+      const enText = el.getAttribute('data-en');
+      const arText = el.getAttribute('data-ar');
+      if (!enText || !arText) return;
+
+      if (currentLang === 'ar') {
+        if (el.classList.contains('section-title')) {
+          el.textContent = arText;
+        } else if (el.tagName === 'P' || el.tagName === 'LI' || el.tagName === 'TD' || el.tagName === 'TH') {
+          el.textContent = arText;
+        }
+      } else {
+        if (el.classList.contains('section-title')) {
+          el.textContent = enText;
+        } else if (el.tagName === 'P' || el.tagName === 'LI' || el.tagName === 'TD' || el.tagName === 'TH') {
+          el.textContent = enText;
+        }
+      }
+    });
+
+    // Update section headers (from data attributes)
+    document.querySelectorAll('.section').forEach(section => {
+      const headerSpan = section.querySelector('.section-title');
+      if (headerSpan) {
+        const enTitle = section.getAttribute('data-en');
+        const arTitle = section.getAttribute('data-ar');
+        headerSpan.textContent = currentLang === 'ar' ? arTitle : enTitle;
+      }
+    });
+
+    // Re-apply search filter
+    applySearchFilter();
+  });
+
+  // Search functionality
+  function applySearchFilter() {
+    const query = searchInput.value.toLowerCase().trim();
+    allSections.forEach(section => {
+      let match = false;
+      const walker = document.createTreeWalker(section, NodeFilter.SHOW_TEXT, null, false);
+      let node;
+      while (node = walker.nextNode()) {
+        if (node.nodeValue.toLowerCase().includes(query)) {
+          match = true;
+          break;
+        }
+      }
+      section.style.display = match || !query ? 'block' : 'none';
+    });
+  }
+
+  searchInput.addEventListener('input', applySearchFilter);
+
+  // Initialize: set English titles
+  document.querySelectorAll('.section').forEach(section => {
+    const headerSpan = section.querySelector('.section-title');
+    if (headerSpan) headerSpan.textContent = section.getAttribute('data-en');
+  });
+</script>
+
+</body>
+</html>
+
